@@ -582,6 +582,11 @@ dialog.lightbox img {
   padding: .05rem .25rem; border-radius: 4px;
 }
 .contact-links a:hover { border-color: var(--text); background: var(--surface2); }
+.contact-plain {
+  color: var(--text);
+  font-weight: 600; font-size: .94rem;
+  user-select: text; cursor: text;
+}
 
 .toast {
   position: fixed; bottom: 1.5rem; left: 50%;
