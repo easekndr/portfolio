@@ -1,44 +1,57 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Home &amp; About | Digital Portfolio</title><link rel="stylesheet" href="css/style.css"></head><body>
+<title>Home &amp; About | Wan Idris Iskandar</title><link rel="stylesheet" href="css/style.css"></head><body>
 <main>
 <section class="hero">
  <div>
-  <span class="tag">Welcome to my portfolio</span>
-  <h1>Wan Idris Iskandar bin Wan Hassan</h1>
+  <p class="hero-intro">Hello, I’m Wan Idris Iskandar,</p>
+  <h1>Software<br>Developer</h1>
+  <p class="hero-loc">based in Melaka, Malaysia.</p>
   <div class="typed" data-words="Computer Science Student @ UTeM|UI/UX Enthusiast|Aspiring Software Developer|Choir &amp; Performing Arts @ VTS"></div>
-  <p>I’m a Computer Science (Software Development) undergraduate at UTeM with hands-on experience in web development, system analysis, and documentation. Currently seeking an internship to build real-world software and sharpen my engineering skills.</p>
+  <p class="hero-bio">I’m a Computer Science (Software Development) undergraduate at UTeM with hands-on experience in web development, system analysis, and documentation. Currently seeking an internship to build real-world software and sharpen my engineering skills.</p>
   <div class="actions"><a class="btn" href="#about">About me ↓</a><a class="btn ghost" href="projects.html">View my work →</a></div>
  </div>
- <div class="avatar"><div><img src="assets/profile.jpg" alt="Profile photo of Wan Idris Iskandar" style="object-position:center 5%"></div></div>
+ <div class="avatar-wrap">
+  <svg class="deco-plus" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+   <path d="M40 8v12M34 14h12M22 24v12M16 30h12M44 32v12M38 38h12"/>
+  </svg>
+  <div class="avatar"><div><img src="assets/profile.jpg" alt="Profile photo of Wan Idris Iskandar" style="object-position:center 5%"></div></div>
+  <svg class="deco-slash" viewBox="0 0 90 30" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true">
+   <path d="M12 26L22 4M26 26L36 4M40 26L50 4M54 26L64 4M68 26L78 4"/>
+  </svg>
+ </div>
+</section>
+
+<section id="about" class="reveal">
+ <h2 class="section-title">about.</h2>
+ <p class="section-lead" style="margin-bottom:1.1rem">I am an undergraduate in Bachelor of Computer Science (Software Development) at Universiti Teknikal Malaysia Melaka (UTeM), originally from Kuala Nerus, Terengganu. With a strong foundation in science from Kolej Matrikulasi Pahang, I enjoy turning ideas into clean, usable web applications and well-structured systems.</p>
+ <p class="section-lead">Beyond coding, I am an active member of Kelab Virtuoso (VTS) UTeM as part of the choir and vocal team. Balancing academic projects, part-time work, and stage performances has taught me adaptability, teamwork, and staying calm under deadlines.</p>
+
+ <div class="ed-timeline">
+  <div class="ed-item">
+   <span class="ed-period">Personal details</span>
+   <div class="ed-body">
+    <dl class="info">
+     <dt>Full name</dt><dd>Wan Idris Iskandar bin Wan Hassan</dd>
+     <dt>Programme</dt><dd>Bachelor in Computer Science (Software Development)</dd>
+     <dt>Matric no.</dt><dd>B032410583</dd>
+     <dt>Hometown</dt><dd>Kuala Nerus, Terengganu</dd>
+     <dt>Study location</dt><dd>Melaka, Malaysia (UTeM)</dd>
+     <dt>Languages</dt><dd>Malay, English</dd>
+    </dl>
+   </div>
+  </div>
+  <div class="ed-item">
+   <span class="ed-period">2024 – 2028 (Ongoing) · UTeM</span>
+   <p class="ed-body">Pursuing Software Development in Melaka while building real-world web systems like ChairShare FTMK and serving as Choir Section AJK &amp; performer in Kelab Virtuoso (VTS).</p>
+  </div>
+ </div>
 </section>
 
 <hr class="section-divider">
 
-<section id="about" class="reveal">
- <div class="page-head" style="margin-top:0"><h2>About me</h2><p>Personal background and details.</p></div>
- <div class="two">
-  <div class="card">
-   <h3>My story</h3>
-   <p style="margin-bottom:.8rem">I am an undergraduate in Bachelor of Computer Science (Software Development) at Universiti Teknikal Malaysia Melaka (UTeM), originally from Kuala Nerus, Terengganu. With a strong foundation in science from Kolej Matrikulasi Pahang, I enjoy turning ideas into clean, usable web applications and well-structured systems.</p>
-   <p>Beyond coding, I am an active member of Kelab Virtuoso (VTS) UTeM as part of the choir and vocal team. Balancing academic projects, part-time work, and stage performances has taught me adaptability, teamwork, and staying calm under deadlines.</p>
-  </div>
-  <div class="card">
-   <h3>Personal details</h3>
-   <dl class="info">
-    <dt>Full name</dt><dd>Wan Idris Iskandar bin Wan Hassan</dd>
-    <dt>Programme</dt><dd>Bachelor in Computer Science (Software Development)</dd>
-    <dt>Matric no.</dt><dd>B032410583</dd>
-    <dt>Hometown</dt><dd>Kuala Nerus, Terengganu</dd>
-    <dt>Study location</dt><dd>Melaka, Malaysia (UTeM)</dd>
-    <dt>Languages</dt><dd>Malay, English</dd>
-   </dl>
-  </div>
- </div>
-</section>
-
 <section class="reveal">
- <h2>Fun facts <small style="color:var(--muted);font-size:.9rem">(click or hover a card)</small></h2>
- <div class="grid">
+ <h2>Fun facts <small style="color:var(--muted);font-size:.9rem;font-weight:500">(click or hover a card)</small></h2>
+ <div class="grid" style="margin-top:1.2rem">
   <button class="flip"><div><span>🎤 Hobby?</span><span>Singing, Playing Piano, Choir &amp; Building Web Apps</span></div></button>
   <button class="flip"><div><span>🍜 Favourite food?</span><span>Nasi Lemak</span></div></button>
   <button class="flip"><div><span>🎵 Performing arts?</span><span>Kelab Virtuoso (VTS) UTeM Choir &amp; Vocals</span></div></button>

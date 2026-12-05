@@ -1,27 +1,76 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Works | Digital Portfolio</title><link rel="stylesheet" href="css/style.css"></head><body>
+<title>Works | Wan Idris Iskandar</title><link rel="stylesheet" href="css/style.css"></head><body>
 <main>
-<div class="page-head"><div class="crumbs">Home › Works</div><h1>Work produced</h1><p>Coursework, personal and freelance projects. Filter by type, then click a card for details.</p></div>
+<div class="page-head">
+ <div class="crumbs">Home › Works</div>
+ <h1 class="section-title">work.</h1>
+ <p>Coursework, personal and freelance projects. Filter by type, then click any project to view details.</p>
+</div>
 <section>
-<div class="filters" role="group" aria-label="Filter projects">
- <button data-f="all" aria-pressed="true">All</button><button data-f="uni" aria-pressed="false">University</button><button data-f="free" aria-pressed="false">Freelance</button><button data-f="school" aria-pressed="false">Previous institution</button></div>
-<div class="grid">
- <button class="card proj" data-cat="uni"><div class="thumb">🌐</div><div class="body"><h3>[Project 1 title]</h3><p>One-line summary.</p><span class="chip">HTML/CSS/JS</span><span class="chip">UTeM</span>
-  <div class="more" hidden><p>[Full description: problem, your role, tools, outcome.]</p><p><a href="#">Live demo</a> · <a href="#">Source code</a></p></div></div></button>
- <button class="card proj" data-cat="uni"><div class="thumb">📱</div><div class="body"><h3>[Project 2 title]</h3><p>One-line summary.</p><span class="chip">Figma</span><span class="chip">UTeM</span>
-  <div class="more" hidden><p>[Full description.]</p></div></div></button>
- <button class="card proj" data-cat="free"><div class="thumb"><img src="assets/chairshare.png" alt="ChairShare FTMK web app screenshot"></div><div class="body"><h3>ChairShare FTMK</h3><p>Real-time lab seating availability &amp; chair transfer web app for FTMK, UTeM.</p><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">HTML/CSS/JS</span>
-  <div class="more" hidden><img src="assets/chairshare.png" alt="ChairShare FTMK interface" style="width:100%;border-radius:10px;margin-bottom:.8rem"><p>A web application developed for the <b>Digital Campus @ FTMK, UTeM</b> initiative to solve seating shortages across computer labs.</p><p><b>Key features:</b> Class rep lab check-in, live public lab capacity dashboard, automatic cross-lab chair transfer with donor capacity validation, and one-click End Class chair return.</p><p><b>Tools:</b></p><div class="tool-list"><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP">PHP</span><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">MySQL</span><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">HTML</span><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">CSS</span><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">JavaScript</span><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" alt="Jira">Jira</span></div></div></div></button>
- <button class="card proj" data-cat="school"><div class="thumb">🏫</div><div class="body"><h3>[School project]</h3><p>One-line summary.</p><span class="chip">SPM / Matric</span>
-  <div class="more" hidden><p>[Description.]</p></div></div></button>
-</div></section>
+ <div class="filters" role="group" aria-label="Filter projects">
+  <button data-f="all" aria-pressed="true">All</button>
+  <button data-f="uni" aria-pressed="false">University</button>
+  <button data-f="free" aria-pressed="false">Freelance</button>
+  <button data-f="school" aria-pressed="false">Previous institution</button>
+ </div>
+ <div class="work-grid">
+  <button class="proj" data-cat="free">
+   <div class="thumb"><img src="assets/chairshare.png" alt="ChairShare FTMK web app screenshot"></div>
+   <div class="body">
+    <span class="proj-meta">Freelance · Digital Campus @ FTMK, UTeM</span>
+    <h3>ChairShare FTMK</h3>
+    <p>Real-time lab seating availability &amp; chair transfer web app for FTMK, UTeM.</p>
+    <span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">HTML/CSS/JS</span>
+    <div class="more" hidden><img src="assets/chairshare.png" alt="ChairShare FTMK interface" style="width:100%;border-radius:8px;margin-bottom:.8rem;border:1px solid var(--border)"><p>A web application developed for the <b>Digital Campus @ FTMK, UTeM</b> initiative to solve seating shortages across computer labs.</p><p style="margin-top:.5rem"><b>Key features:</b> Class rep lab check-in, live public lab capacity dashboard, automatic cross-lab chair transfer with donor capacity validation, and one-click End Class chair return.</p><p style="margin-top:.6rem"><b>Tools:</b></p><div class="tool-list"><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP">PHP</span><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">MySQL</span><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">HTML</span><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">CSS</span><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">JavaScript</span><span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" alt="Jira">Jira</span></div></div>
+   </div>
+  </button>
 
-<dialog id="dlg" aria-labelledby="dt"><h3 id="dt"></h3><div class="d" style="color:var(--muted);margin:.8rem 0"></div><button class="btn" data-close>Close</button></dialog>
+  <button class="proj" data-cat="uni">
+   <div class="thumb"><div class="thumb-ph"><span class="ph-icon">🌐</span><span class="ph-label">University Project</span></div></div>
+   <div class="body">
+    <span class="proj-meta">University · UTeM</span>
+    <h3>[Project 1 title]</h3>
+    <p>One-line summary.</p>
+    <span class="chip">HTML/CSS/JS</span><span class="chip">UTeM</span>
+    <div class="more" hidden><p>[Full description: problem, your role, tools, outcome.]</p><p style="margin-top:.6rem"><a href="#">Live demo</a> · <a href="#">Source code</a></p></div>
+   </div>
+  </button>
+
+  <button class="proj" data-cat="uni">
+   <div class="thumb"><div class="thumb-ph"><span class="ph-icon">📱</span><span class="ph-label">UI/UX &amp; Mobile</span></div></div>
+   <div class="body">
+    <span class="proj-meta">University · UTeM</span>
+    <h3>[Project 2 title]</h3>
+    <p>One-line summary.</p>
+    <span class="chip">Figma</span><span class="chip">UTeM</span>
+    <div class="more" hidden><p>[Full description.]</p></div>
+   </div>
+  </button>
+
+  <button class="proj" data-cat="school">
+   <div class="thumb"><div class="thumb-ph"><span class="ph-icon">🏫</span><span class="ph-label">Previous Institution</span></div></div>
+   <div class="body">
+    <span class="proj-meta">Previous Institution · SPM / Matric</span>
+    <h3>[School project]</h3>
+    <p>One-line summary.</p>
+    <span class="chip">SPM / Matric</span>
+    <div class="more" hidden><p>[Description.]</p></div>
+   </div>
+  </button>
+ </div>
+</section>
+
+<dialog id="dlg" aria-labelledby="dt">
+ <h3 id="dt"></h3>
+ <div class="d" style="color:var(--text);margin:.9rem 0;opacity:.92"></div>
+ <button class="btn" data-close>Close</button>
+</dialog>
 
 <hr class="section-divider">
 
 <section class="reveal">
- <div class="page-head" style="margin-top:0"><h2>Working experience</h2></div>
+ <h2 class="section-title" style="font-size:clamp(2.6rem,6vw,4.2rem)">experience.</h2>
+ <p class="section-lead">Part-time roles that built operational discipline, customer communication, and teamwork under pressure.</p>
  <div class="timeline">
   <div class="tl reveal">
    <time>Feb 2026 – Mar 2026 · Aug 2026 – Sep 2026</time>
