@@ -35,7 +35,7 @@ document.body.insertAdjacentHTML('afterbegin', `
 document.querySelector('main').id = 'main';
 const prev = PAGES[idx - 1], next = PAGES[idx + 1];
 document.querySelector('main').insertAdjacentHTML('beforeend', `<div class="pager">${prev?`<a class="btn ghost" href="${prev[0]}">← ${prev[1]}</a>`:'<span></span>'}${next?`<a class="btn" href="${next[0]}">${next[1]} →</a>`:'<span></span>'}</div>`);
-document.body.insertAdjacentHTML('beforeend', `<footer>© ${new Date().getFullYear()} ${FULL_NAME} · Universiti Teknikal Malaysia Melaka · Built for BITI HCI</footer><div class="toast" id="toast" role="status"></div>`);
+document.body.insertAdjacentHTML('beforeend', `<footer>© ${new Date().getFullYear()} ${FULL_NAME} · Universiti Teknikal Malaysia Melaka</footer><div class="toast" id="toast" role="status"></div>`);
 
 // mobile menu
 const mbtn = document.getElementById('mbtn'), menu = document.getElementById('menu');
