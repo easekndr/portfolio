@@ -28,23 +28,14 @@ const SOCIALS_HTML = `
 document.body.insertAdjacentHTML('afterbegin', `
 <a class="skip" href="#main">Skip to content</a><div id="progress"></div>
 <header><nav class="nav" aria-label="Main">
-<a class="logo" href="index.html">${NAME}</a>
+<a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">WI</span>${NAME}</a>
 <ul id="menu">${PAGES.map(p => `<li><a class="link" href="${p[0]}" ${p[0]===cur?'aria-current="page"':''}>${p[1]}</a></li>`).join('')}</ul>
-<div class="nav-right">${SOCIALS_HTML}<button class="icon-btn" id="theme" aria-label="Toggle light/dark theme" title="Toggle theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
-<button class="menu-btn" id="mbtn" aria-label="Open menu" aria-expanded="false">☰</button></div></nav></header>`);
+<div class="nav-right">${SOCIALS_HTML}<button class="menu-btn" id="mbtn" aria-label="Open menu" aria-expanded="false">☰</button></div></nav></header>`);
 
 document.querySelector('main').id = 'main';
 const prev = PAGES[idx - 1], next = PAGES[idx + 1];
 document.querySelector('main').insertAdjacentHTML('beforeend', `<div class="pager">${prev?`<a class="btn ghost" href="${prev[0]}">← ${prev[1]}</a>`:'<span></span>'}${next?`<a class="btn" href="${next[0]}">${next[1]} →</a>`:'<span></span>'}</div>`);
 document.body.insertAdjacentHTML('beforeend', `<footer>© ${new Date().getFullYear()} ${FULL_NAME} · Universiti Teknikal Malaysia Melaka · Built for BITI HCI</footer><div class="toast" id="toast" role="status"></div>`);
-
-// theme
-const root = document.documentElement;
-root.dataset.theme = localStorage.getItem('theme') || 'light';
-document.getElementById('theme').onclick = () => {
-  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  localStorage.setItem('theme', root.dataset.theme);
-};
 
 // mobile menu
 const mbtn = document.getElementById('mbtn'), menu = document.getElementById('menu');
@@ -74,7 +65,7 @@ const io = new IntersectionObserver(es => es.forEach(e => {
     }, 40);
   }
   io.unobserve(e.target);
-}), { threshold: .15 });
+}), { threshold: .12 });
 document.querySelectorAll('.reveal,[data-count]').forEach(el => io.observe(el));
 
 // typed text
