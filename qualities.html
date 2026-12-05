@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qualities | Digital Portfolio</title><link rel="stylesheet" href="css/style.css"></head><body>
+<main>
+<div class="page-head"><div class="crumbs">Home › Qualities</div><h1>Personal qualities</h1><p>Interactive overview of my languages, soft skills, IT stack, and performing arts involvement at UTeM.</p></div>
+
+<section class="two reveal">
+ <div class="card">
+  <h2>🗣️ Languages</h2>
+  <div class="bar"><div class="l"><span>Malay</span><span>Native (100%)</span></div><div class="t"><div class="f" data-v="100"></div></div></div>
+  <div class="bar"><div class="l"><span>English</span><span>Good (85%)</span></div><div class="t"><div class="f" data-v="85"></div></div></div>
+
+  <h2 style="margin-top:1.5rem">💬 Soft skills <small style="color:var(--muted);font-size:.85rem">(click to inspect)</small></h2>
+  <div class="soft-grid">
+   <button class="soft-btn" aria-expanded="true" data-title="Adaptability" data-desc="Quick to adjust across different environments — from software development coursework to part-time operations and live stage performances."><span>🌱</span><b>Adaptability</b></button>
+   <button class="soft-btn" aria-expanded="false" data-title="Time management" data-desc="Having a packed schedule from participating in Kelab Virtuoso (VTS) events and rehearsals alongside my Computer Science studies taught me how to prioritise tasks and manage my time effectively."><span>⏱️</span><b>Time management</b></button>
+   <button class="soft-btn" aria-expanded="false" data-title="Teamwork" data-desc="Collaborates effectively with classmates in system projects and coordinates choir members as an Ahli Jawatankuasa."><span>🤝</span><b>Teamwork</b></button>
+   <button class="soft-btn" aria-expanded="false" data-title="Documentation" data-desc="Experienced in writing structured technical reports, WBS/RACI plans, test cases, and Jira tracking documentation."><span>📝</span><b>Documentation</b></button>
+  </div>
+  <div class="soft-detail" id="soft-detail" role="region" aria-live="polite"><b>Adaptability:</b> Quick to adjust across different environments — from software development coursework to part-time operations and live stage performances.</div>
+ </div>
+
+ <div class="card sk">
+  <h2>💻 IT skills</h2>
+  <div class="filters" style="margin:.8rem 0 1rem" role="group" aria-label="Filter IT skills">
+   <button data-it="all" aria-pressed="true">All</button>
+   <button data-it="dev" aria-pressed="false">Web &amp; Code</button>
+   <button data-it="db" aria-pressed="false">Database</button>
+   <button data-it="tools" aria-pressed="false">Tools</button>
+  </div>
+  <div class="it-group" data-group="dev">
+   <h3>Programming &amp; web development</h3>
+   <div class="tool-list">
+    <span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">HTML</span>
+    <span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">CSS</span>
+    <span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP">PHP</span>
+    <span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">JavaScript</span>
+   </div>
+  </div>
+  <div class="it-group" data-group="db">
+   <h3>Database</h3>
+   <div class="tool-list">
+    <span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">MySQL</span>
+    <span class="tool-badge">🗄️ phpMyAdmin</span>
+    <span class="tool-badge">📐 Database Design (ERD)</span>
+   </div>
+  </div>
+  <div class="it-group" data-group="tools">
+   <h3>Tools &amp; software</h3>
+   <div class="tool-list">
+    <span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code">VS Code</span>
+    <span class="tool-badge">🧰 XAMPP</span>
+    <span class="tool-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva">Canva</span>
+    <span class="tool-badge">📄 Microsoft Office</span>
+    <span class="tool-badge">📑 Adobe Acrobat</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="reveal">
+ <h2>🎶 Club &amp; Society</h2>
+ <div class="card">
+  <div class="club-head">
+   <div class="club-logo"><img src="assets/vts-logo.png" alt="Kelab Virtuoso (VTS) UTeM logo"></div>
+   <div>
+    <h3>Kelab Virtuoso (VTS) UTeM</h3>
+    <p>Student Music &amp; Performing Arts Club · Universiti Teknikal Malaysia Melaka (UTeM)</p>
+    <div style="margin-top:.4rem"><span class="chip">Choir Section — Ahli Jawatankuasa</span><span class="chip">Choir Singer</span><span class="chip">Backup Vocalist</span></div>
+   </div>
+  </div>
+
+  <p style="color:var(--muted);margin-bottom:1rem">Click an event card or filter button below to explore my roles and concert photos (click any photo to view full size).</p>
+
+  <div class="event-cards">
+   <button class="ev-card" data-ev="berhati">
+    <span class="chip">Annual Concert (2025 &amp; 2026)</span>
+    <h3>🎤 BERHATI</h3>
+    <p><b>Role:</b> Choir Section — Ahli Jawatankuasa (AJK). Helped coordinate choir rehearsals and performed at UTeM's annual community concert.</p>
+   </button>
+   <button class="ev-card" data-ev="convo">
+    <span class="chip">University Ceremony</span>
+    <h3>🎓 Annual Convocation Ceremony</h3>
+    <p><b>Role:</b> Choir Singer. Performed live with the official UTeM choir ensemble during the annual convocation ceremony.</p>
+   </button>
+   <button class="ev-card" data-ev="ancala">
+    <span class="chip">Minggu Haluan Siswa</span>
+    <h3>🌙 Malam Ancala</h3>
+    <p><b>Role:</b> Backup Vocalist. Performed on the final night of UTeM orientation week in Kelab Virtuoso's Malam Ancala showcase.</p>
+   </button>
+  </div>
+
+  <div class="filters" role="group" aria-label="Filter club photos">
+   <button data-ev="all" aria-pressed="true">All Photos (6)</button>
+   <button data-ev="berhati" aria-pressed="false">BERHATI</button>
+   <button data-ev="convo" aria-pressed="false">Convocation Choir</button>
+   <button data-ev="ancala" aria-pressed="false">Malam Ancala</button>
+  </div>
+
+  <div class="gallery">
+   <button class="g-item" data-cat="berhati">
+    <img src="assets/vts-berhati-2.jpg" alt="BERHATI 2025 choir stage performance">
+    <div class="g-cap"><span class="chip">BERHATI 2025</span><h4>BERHATI Night Showcase</h4><p>Choir Section AJK &amp; vocalist performing with the Kelab Virtuoso ensemble.</p></div>
+   </button>
+   <button class="g-item" data-cat="berhati">
+    <img src="assets/vts-berhati-1.jpg" alt="Formal tuxedo stage vocal performance">
+    <div class="g-cap"><span class="chip">BERHATI</span><h4>Formal Stage Performance</h4><p>Choir vocal performance in formal concert attire.</p></div>
+   </button>
+   <button class="g-item" data-cat="berhati">
+    <img src="assets/vts-musician.jpg" alt="Kelab Virtuoso musician shirt live performance">
+    <div class="g-cap"><span class="chip">BERHATI</span><h4>Live Vocal Ensemble</h4><p>Performing on stage in Kelab Virtuoso Musician attire.</p></div>
+   </button>
+   <button class="g-item" data-cat="berhati">
+    <img src="assets/vts-vocal.jpg" alt="Kelab Virtuoso stage singing performance">
+    <div class="g-cap"><span class="chip">Kelab Virtuoso</span><h4>Stage Vocal Performance</h4><p>Engaging the UTeM audience during a live club showcase.</p></div>
+   </button>
+   <button class="g-item" data-cat="convo">
+    <img src="assets/vts-convo.jpg" alt="UTeM Annual Convocation Ceremony choir">
+    <div class="g-cap"><span class="chip">Convocation</span><h4>Annual Convocation Choir</h4><p>Singing with the UTeM choir ensemble during the convocation ceremony.</p></div>
+   </button>
+   <button class="g-item" data-cat="ancala">
+    <img src="assets/vts-ancala.jpg" alt="Malam Ancala Minggu Haluan Siswa concert">
+    <div class="g-cap"><span class="chip">Minggu Haluan Siswa</span><h4>Malam Ancala Concert</h4><p>Backup vocalist for Kelab Virtuoso on the final night of orientation week.</p></div>
+   </button>
+  </div>
+ </div>
+</section>
+
+<dialog id="lb" class="lightbox" aria-labelledby="lbt">
+ <img src="" alt="">
+ <h3 id="lbt" style="margin-top:.9rem"></h3>
+ <p style="color:var(--muted)"></p>
+ <div class="lb-foot">
+  <div style="display:flex;gap:.5rem"><button class="btn ghost" data-prev>← Prev</button><button class="btn ghost" data-next>Next →</button></div>
+  <button class="btn" data-close>Close</button>
+ </div>
+</dialog>
+</main><script src="js/main.js"></script></body></html>
